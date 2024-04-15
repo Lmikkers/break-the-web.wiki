@@ -33,5 +33,7 @@ https://www.ah.nl/
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/ba28a1fc-bdd7-4ec2-a71c-3cb58c1f16a1">
 
 
+Na het uitvoeren van de LightSpeed en Lighthouse test zie ik dat door de scripts en javascript de laadtijd erg traag wordt. Als dit verbeterd wordt dan gaat de website al een stuk vooruit. Verder is de content ook heel veel, waardoor het lang duurt om dit in te laden.
+
 #### Content/Ad blockers
 Onderzoek wat er gebeurt als content en/of ad blockers aan staan. 
