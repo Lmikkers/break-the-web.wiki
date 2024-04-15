@@ -19,6 +19,19 @@ https://www.ah.nl/
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/4cb8e581-981a-469b-8bd5-5f6b2083dbd0">
 
 
+> Lighthouse
+<img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/7bbb6ffe-bc78-48b4-9883-f9b9957b507a">
+
+
+### Mobiel
+> PageSpeed Insights
+
+<img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/fc48a906-3c87-45ca-938f-7e0017dcd57f">
+
+> Lighthouse 
+
+<img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/ba28a1fc-bdd7-4ec2-a71c-3cb58c1f16a1">
+
 
 #### Content/Ad blockers
 Onderzoek wat er gebeurt als content en/of ad blockers aan staan. 
