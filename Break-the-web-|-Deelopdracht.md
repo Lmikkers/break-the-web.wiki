@@ -73,7 +73,7 @@ Om dit probleem op te lossen kun je verschillende dingen toepassen om je website
 
 - **Progressive Enhancement:** Dit is een coding strategy waar je begint met bouwen vanuit dat de basisfunctionaliteit zonder JavaScript werkt
 - **Semantische HTML:** Wanneer je semantisch correcte HTML-tags voor structuur en inhoud gebruikt, zorg je ervoor dat de website goed kan functioneren, zelfs zonder JavaScript.
-- ** Accessibility:** Zorg ervoor dat de website makkelijk te gebruiken is voor iedereen, zelfs als ze geen JavaScript gebruiken, door te voldoen aan toegankelijkheidsregels.
+- **Accessibility:** Zorg ervoor dat de website makkelijk te gebruiken is voor iedereen, zelfs als ze geen JavaScript gebruiken, door te voldoen aan toegankelijkheidsregels.
 - **Server-side Rendering:** Overweeg om belangrijke functionaliteit aan de serverzijde te implementeren, zodat de website niet volledig afhankelijk is van JavaScript voor het renderen van inhoud en functionaliteit.
 
 #### Test Albert Heijn
