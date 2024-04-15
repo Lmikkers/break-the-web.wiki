@@ -52,13 +52,8 @@ Je kunt ook bepaalde elementen blokkeren, waardoor deze niet meer worden ingelad
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/882f86d0-b476-40c7-8778-a0cc593e1633">
 
 
+***
 
-
-#### Criteria
-- [x] Elke student heeft een performance test uitgevoerd en daarnaast nog minimaal 2 _features_ onderzocht
-- [ ] Er is uitgezocht en gedocumenteerd welke problemen de _features_ kunnen veroorzaken (verzamel cijfers, meningen, ervaringen)
-- [ ] Er is uitgezocht en gedocumenteerd hoe je dit kunt testen (hoe kun je een _feature_ ‘uitzetten’ in je browser)
-- [ ] Er is uitgezocht en gedocumenteerd hoe je de problemen zou kunnen fixen
 
 ### Javascript
 
@@ -99,3 +94,11 @@ Verder viel het me op dat je geen cookies scherm in het begin krijgt, dit werkt 
 <img width="800" alt="Scherm­afbeelding 2024-04-15 om 12 16 05" src="https://github.com/Lmikkers/break-the-web/assets/94455811/6594ec32-df50-4371-8773-9219393b2aaf">
 <img width="800" alt="Scherm­afbeelding 2024-04-15 om 12 15 52" src="https://github.com/Lmikkers/break-the-web/assets/94455811/7df98e7e-2b75-4c17-99e6-a2dab86966c7">
 
+
+***
+
+#### Criteria
+- [x] Elke student heeft een performance test uitgevoerd en daarnaast nog minimaal 2 _features_ onderzocht
+- [x] Er is uitgezocht en gedocumenteerd welke problemen de _features_ kunnen veroorzaken (verzamel cijfers, meningen, ervaringen)
+- [x] Er is uitgezocht en gedocumenteerd hoe je dit kunt testen (hoe kun je een _feature_ ‘uitzetten’ in je browser)
+- [x] Er is uitgezocht en gedocumenteerd hoe je de problemen zou kunnen fixen
