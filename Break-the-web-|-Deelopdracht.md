@@ -2,14 +2,8 @@
 
 Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
 
-#### Performance test & Internet snelheid
-Doe een performance test en onderzoek hoe websites werken als iemand met een hele lage internet snelheid een website bezoekt. 
-
-Analyseer de verschillende metrics voor een Performance test met [Lighthouse](https://developer.chrome.com/docs/lighthouse) of [PageSpeed Insights](https://pagespeed.web.dev). Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren. Bekijk welke _Opportunities_ en _Diagnostics_ zijn gevonden
-
-
-## Performance test Albert Heijn
-https://www.ah.nl/
+### Performance test & Internet snelheid
+> https://www.ah.nl/
 
 ### Desktop
 > PageSpeed Insights
