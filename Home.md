@@ -7,5 +7,8 @@ Doe een performance test en onderzoek hoe websites werken als iemand met een hel
 
 Analyseer de verschillende metrics voor een Performance test met [Lighthouse](https://developer.chrome.com/docs/lighthouse) of [PageSpeed Insights](https://pagespeed.web.dev). Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren. Bekijk welke _Opportunities_ en _Diagnostics_ zijn gevonden
 
+
+## Albertheijn
+
 #### Content/Ad blockers
 Onderzoek wat er gebeurt als content en/of ad blockers aan staan. 
