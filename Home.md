@@ -11,5 +11,9 @@ Analyseer de verschillende metrics voor een Performance test met [Lighthouse](ht
 ## Performance test Albert Heijn
 https://www.ah.nl/
 
+### Desktop
+<img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/aef2e035-c7b2-4cc9-9d43-0f3ea95e0b94">
+
+
 #### Content/Ad blockers
 Onderzoek wat er gebeurt als content en/of ad blockers aan staan. 
