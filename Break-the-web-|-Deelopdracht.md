@@ -2,7 +2,7 @@
 
 Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
 
-### Performance test & Internet snelheid | 15 april
+### Performance test & Internet snelheid | 📅 15 april
 > https://www.ah.nl/
 
 ### Desktop
