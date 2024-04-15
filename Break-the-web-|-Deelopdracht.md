@@ -37,7 +37,11 @@ Na het uitvoeren van de LightSpeed en Lighthouse test zie ik dat door de scripts
 ### Content/Ad blockers
 > Ad blocker
 
-Onderzoek wat er gebeurt als content en/of ad blockers aan staan. De Albert Heijn heeft geen reclame op de website, maar als dit aan zou staan zou adblocker het uitzetten. Hierdoor laad de website sneller en is het overzichtelijker, want je ziet alleen wat je wilt zien.
+Onderzoek wat er gebeurt als content en/of ad blockers aan staan. Als eerste als ik op de site van de Albert Heijn kom, krijg ik een scherm van de adblocker met daarin een melding welke ads of server er wordt gebruikt en of je door wilt gaan, zie screenshot hieronder:.
+
+<img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/eafb54d2-2db5-4043-90db-1af6f983747f">
+
+Verder heeft de Albert Heijn geen ads/ reclame op hun website, maar als dit aan zou staan zou adblocker het uitzetten. Hierdoor laad de website sneller en is het overzichtelijker, want je ziet alleen wat je wilt zien. Ook zoals je al kunt zien in de foto hier boven, meld adblocker welke trackers de website gebruik en of je door wilt gaan.
 
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/0587d207-2565-4717-92ca-1bca0c43a772">
 
@@ -51,8 +55,11 @@ Je kunt ook bepaalde elementen blokkeren, waardoor deze niet meer worden ingelad
 ### Javascript
 <img width="800" alt="Scherm­afbeelding 2024-04-15 om 12 15 36" src="https://github.com/Lmikkers/break-the-web/assets/94455811/6016055b-c0a3-4735-a5b4-a9ddbd34b89e">
 
-Ik heb gemerkt als ik Javascript uitzet dat de volgende punten niet meer werken:
+Ik heb gemerkt als ik Javascript uitzet dat best veel elementen niet meer werken, zie hieronder welke elementen:
 
+Verder viel het me op dat je geen cookies scherm in het begin krijgt, dit werkt denk ik ook met Javascript, vandaar dat dit dus ook niet werkt.
+
+**Werkt niet:**
 * Dropdown menu items
 * Zoekfunctie
 * Persoonlijk account
