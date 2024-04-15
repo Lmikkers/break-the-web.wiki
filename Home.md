@@ -12,6 +12,8 @@ Analyseer de verschillende metrics voor een Performance test met [Lighthouse](ht
 https://www.ah.nl/
 
 ### Desktop
+> PageSpeed Insights
+
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/aef2e035-c7b2-4cc9-9d43-0f3ea95e0b94">
 
 
