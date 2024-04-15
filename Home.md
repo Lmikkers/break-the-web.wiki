@@ -39,6 +39,9 @@ Na het uitvoeren van de LightSpeed en Lighthouse test zie ik dat door de scripts
 > Onderzoek wat er gebeurt als content en/of ad blockers aan staan. 
 
 > Ad blocker
+
+De Albert Heijn heeft geen reclame, maar als dit aan zou staan zou adblocker het uitzetten. Hierdoor laad de website sneller en is het overzichtelijker, want je ziet alleen wat je wilt zien.
+
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/0587d207-2565-4717-92ca-1bca0c43a772">
 
 Je kunt ook bepaalde elementen blokkeren, waardoor deze niet meer worden ingeladen, hierdoor zou de pagina bijvoorbeeld sneller geladen kunnen worden, of kun je bepaalde elementen die je niet wilt zien uitzetten.
