@@ -48,3 +48,23 @@ Je kunt ook bepaalde elementen blokkeren, waardoor deze niet meer worden ingelad
 
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/882f86d0-b476-40c7-8778-a0cc593e1633">
 
+
+### Javascript
+<img width="800" alt="Scherm­afbeelding 2024-04-15 om 12 15 36" src="https://github.com/Lmikkers/break-the-web/assets/94455811/6016055b-c0a3-4735-a5b4-a9ddbd34b89e">
+
+Ik heb gemerkt als ik Javascript uitzet dat de volgende punten niet meer werken:
+
+* Dropdown menu items
+* Zoekfunctie
+* Persoonlijk account
+* Gepersonaliseerde lijsten
+* Iconen verdwijnen
+* Buttons werken niet
+* Afbeeldingen laden niet
+* Geen cookies
+
+#### Zoekfunctie werkt niet
+
+<img width="800" alt="Scherm­afbeelding 2024-04-15 om 12 16 05" src="https://github.com/Lmikkers/break-the-web/assets/94455811/6594ec32-df50-4371-8773-9219393b2aaf">
+<img width="800" alt="Scherm­afbeelding 2024-04-15 om 12 15 52" src="https://github.com/Lmikkers/break-the-web/assets/94455811/7df98e7e-2b75-4c17-99e6-a2dab86966c7">
+
