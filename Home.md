@@ -38,5 +38,10 @@ Na het uitvoeren van de LightSpeed en Lighthouse test zie ik dat door de scripts
 ### Content/Ad blockers
 > Onderzoek wat er gebeurt als content en/of ad blockers aan staan. 
 
+> Ad blocker
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/0587d207-2565-4717-92ca-1bca0c43a772">
+
+Je kunt ook bepaalde elementen blokkeren, waardoor deze niet meer worden ingeladen, hierdoor zou de pagina bijvoorbeeld sneller geladen kunnen worden, of kun je bepaalde elementen die je niet wilt zien uitzetten.
+
+<img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/882f86d0-b476-40c7-8778-a0cc593e1633">
 
