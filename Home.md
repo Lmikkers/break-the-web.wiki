@@ -14,6 +14,9 @@ https://www.ah.nl/
 ### Desktop
 > PageSpeed Insights
 
+Na het uitvoeren van de LightSpeed en Lighthouse test zie ik dat door de scripts en javascript de laadtijd erg traag wordt. Als dit verbeterd wordt dan gaat de website al een stuk vooruit. Verder is de content ook heel veel, waardoor het lang duurt om dit in te laden.
+
+
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/aef2e035-c7b2-4cc9-9d43-0f3ea95e0b94">
 
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/4cb8e581-981a-469b-8bd5-5f6b2083dbd0">
@@ -31,9 +34,6 @@ https://www.ah.nl/
 > Lighthouse 
 
 <img width="800" alt="image" src="https://github.com/Lmikkers/break-the-web/assets/94455811/ba28a1fc-bdd7-4ec2-a71c-3cb58c1f16a1">
-
-
-Na het uitvoeren van de LightSpeed en Lighthouse test zie ik dat door de scripts en javascript de laadtijd erg traag wordt. Als dit verbeterd wordt dan gaat de website al een stuk vooruit. Verder is de content ook heel veel, waardoor het lang duurt om dit in te laden.
 
 
 ***
